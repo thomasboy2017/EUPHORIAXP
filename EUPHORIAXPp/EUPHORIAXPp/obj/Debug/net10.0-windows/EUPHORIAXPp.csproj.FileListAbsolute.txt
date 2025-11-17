@@ -1,0 +1,21 @@
+C:\Users\matth\source\repos\EUPHORIAXPp\EUPHORIAXPp\obj\Debug\net10.0-windows\Start Menu.baml
+C:\Users\matth\source\repos\EUPHORIAXPp\EUPHORIAXPp\obj\Debug\net10.0-windows\Start Menu.g.cs
+C:\Users\matth\source\repos\EUPHORIAXPp\EUPHORIAXPp\obj\Debug\net10.0-windows\App.g.cs
+C:\Users\matth\source\repos\EUPHORIAXPp\EUPHORIAXPp\obj\Debug\net10.0-windows\EUPHORIAXPp_MarkupCompile.cache
+C:\Users\matth\source\repos\EUPHORIAXPp\EUPHORIAXPp\bin\Debug\net10.0-windows\EUPHORIAXPp.exe
+C:\Users\matth\source\repos\EUPHORIAXPp\EUPHORIAXPp\bin\Debug\net10.0-windows\EUPHORIAXPp.deps.json
+C:\Users\matth\source\repos\EUPHORIAXPp\EUPHORIAXPp\bin\Debug\net10.0-windows\EUPHORIAXPp.runtimeconfig.json
+C:\Users\matth\source\repos\EUPHORIAXPp\EUPHORIAXPp\bin\Debug\net10.0-windows\EUPHORIAXPp.dll
+C:\Users\matth\source\repos\EUPHORIAXPp\EUPHORIAXPp\bin\Debug\net10.0-windows\EUPHORIAXPp.pdb
+C:\Users\matth\source\repos\EUPHORIAXPp\EUPHORIAXPp\obj\Debug\net10.0-windows\MainWindow.baml
+C:\Users\matth\source\repos\EUPHORIAXPp\EUPHORIAXPp\obj\Debug\net10.0-windows\MainWindow.g.cs
+C:\Users\matth\source\repos\EUPHORIAXPp\EUPHORIAXPp\obj\Debug\net10.0-windows\EUPHORIAXPp.g.resources
+C:\Users\matth\source\repos\EUPHORIAXPp\EUPHORIAXPp\obj\Debug\net10.0-windows\EUPHORIAXPp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\matth\source\repos\EUPHORIAXPp\EUPHORIAXPp\obj\Debug\net10.0-windows\EUPHORIAXPp.AssemblyInfoInputs.cache
+C:\Users\matth\source\repos\EUPHORIAXPp\EUPHORIAXPp\obj\Debug\net10.0-windows\EUPHORIAXPp.AssemblyInfo.cs
+C:\Users\matth\source\repos\EUPHORIAXPp\EUPHORIAXPp\obj\Debug\net10.0-windows\EUPHORIAXPp.csproj.CoreCompileInputs.cache
+C:\Users\matth\source\repos\EUPHORIAXPp\EUPHORIAXPp\obj\Debug\net10.0-windows\EUPHORIAXPp.dll
+C:\Users\matth\source\repos\EUPHORIAXPp\EUPHORIAXPp\obj\Debug\net10.0-windows\refint\EUPHORIAXPp.dll
+C:\Users\matth\source\repos\EUPHORIAXPp\EUPHORIAXPp\obj\Debug\net10.0-windows\EUPHORIAXPp.pdb
+C:\Users\matth\source\repos\EUPHORIAXPp\EUPHORIAXPp\obj\Debug\net10.0-windows\EUPHORIAXPp.genruntimeconfig.cache
+C:\Users\matth\source\repos\EUPHORIAXPp\EUPHORIAXPp\obj\Debug\net10.0-windows\ref\EUPHORIAXPp.dll

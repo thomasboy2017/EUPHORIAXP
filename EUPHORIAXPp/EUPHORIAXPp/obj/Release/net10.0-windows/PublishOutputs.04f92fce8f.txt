@@ -1,0 +1,5 @@
+C:\Users\matth\OneDrive - UNT System\Documents\P\EUPHORIAXPp.exe
+C:\Users\matth\OneDrive - UNT System\Documents\P\EUPHORIAXPp.dll
+C:\Users\matth\OneDrive - UNT System\Documents\P\EUPHORIAXPp.deps.json
+C:\Users\matth\OneDrive - UNT System\Documents\P\EUPHORIAXPp.runtimeconfig.json
+C:\Users\matth\OneDrive - UNT System\Documents\P\EUPHORIAXPp.pdb

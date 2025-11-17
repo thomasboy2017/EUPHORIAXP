@@ -1,0 +1,36 @@
+﻿<Window x:Class="CustomShell.StartMenu"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Width="320" Height="450"
+        WindowStyle="None"
+        AllowsTransparency="True"
+        Background="Transparent"
+        Topmost="True"
+        ShowInTaskbar="False"
+        Opacity="0">
+
+    <!-- Fade-in animation -->
+    <Window.Triggers>
+        <EventTrigger RoutedEvent="Window.Loaded">
+            <BeginStoryboard>
+                <Storyboard>
+                    <DoubleAnimation Storyboard.TargetProperty="Opacity"
+                                     From="0" To="1" Duration="0:0:0.3"/>
+                </Storyboard>
+            </BeginStoryboard>
+        </EventTrigger>
+    </Window.Triggers>
+
+    <!-- Main container -->
+    <Border CornerRadius="10" Background="#CC008000" Padding="10" BorderBrush="White" BorderThickness="1">
+        <DockPanel>
+            <!-- Header -->
+            <TextBlock Text="Start Menu" FontSize="18" Foreground="White" Margin="0,0,0,10" DockPanel.Dock="Top"/>
+
+            <!-- Scrollable app list -->
+            <ScrollViewer VerticalScrollBarVisibility="Auto">
+                <StackPanel x:Name="AppList" Orientation="Vertical" />
+            </ScrollViewer>
+        </DockPanel>
+    </Border>
+</Window>
