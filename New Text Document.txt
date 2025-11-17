@@ -1,0 +1,12 @@
+ Splash Screen Feature:
+
+Displays a loading window with a progress bar for 3 seconds before the main taskbar loads.
+Smooth transition from splash to main UI.
+
+✔ Previous Features:
+
+Failsafe hotkey (Ctrl + Alt + R) to restore Explorer.
+Gray screen fix (UI loads immediately).
+Hover effects, icons, animations, and texture.
+Shell replacement logic + uninstaller button.
+PowerShell scripts for install/uninstall.
